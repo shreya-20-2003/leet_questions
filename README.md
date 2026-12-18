@@ -8,6 +8,7 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/shreya-20-2003/leet_questions/tree/master/0048-rotate-image) |
 | [1992-find-all-groups-of-farmland](https://github.com/shreya-20-2003/leet_questions/tree/master/1992-find-all-groups-of-farmland) |
 ## Depth-First Search
 |  |
@@ -20,5 +21,10 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/shreya-20-2003/leet_questions/tree/master/0048-rotate-image) |
 | [1992-find-all-groups-of-farmland](https://github.com/shreya-20-2003/leet_questions/tree/master/1992-find-all-groups-of-farmland) |
+## Math
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/shreya-20-2003/leet_questions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
